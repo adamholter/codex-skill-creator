@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" fill="#f8f8f5"/>
+  <rect x="36" y="34" width="1128" height="607" rx="18" fill="#fffef9" stroke="#111" stroke-width="4"/>
+  <path d="M92 110c140-42 320-55 514-36 132 13 259 36 405 74" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M95 126c169-39 349-42 548-22 122 12 237 31 367 57" stroke="#111" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+  <text x="92" y="100" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="54">Codex Skill Creator</text>
+  <text x="94" y="154" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="28">Scaffold a skill. Validate the frontmatter. Generate openai.yaml.</text>
+
+  <rect x="92" y="208" width="296" height="330" rx="20" fill="#fff" stroke="#111" stroke-width="4"/>
+  <text x="116" y="248" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="32">1. Init</text>
+  <text x="116" y="290" fill="#111" font-family="'Courier New', monospace" font-size="22">python3 scripts/</text>
+  <text x="116" y="318" fill="#111" font-family="'Courier New', monospace" font-size="22">init_skill.py</text>
+  <text x="116" y="360" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="24">Creates:</text>
+  <text x="128" y="396" fill="#111" font-family="'Courier New', monospace" font-size="20">SKILL.md</text>
+  <text x="128" y="426" fill="#111" font-family="'Courier New', monospace" font-size="20">scripts/</text>
+  <text x="128" y="456" fill="#111" font-family="'Courier New', monospace" font-size="20">references/</text>
+  <text x="128" y="486" fill="#111" font-family="'Courier New', monospace" font-size="20">assets/</text>
+
+  <rect x="452" y="208" width="296" height="330" rx="20" fill="#fff" stroke="#111" stroke-width="4"/>
+  <text x="476" y="248" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="32">2. Validate</text>
+  <text x="476" y="290" fill="#111" font-family="'Courier New', monospace" font-size="22">python3 scripts/</text>
+  <text x="476" y="318" fill="#111" font-family="'Courier New', monospace" font-size="22">quick_validate.py</text>
+  <text x="476" y="372" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="24">Checks:</text>
+  <text x="488" y="408" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="22">name</text>
+  <text x="488" y="438" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="22">description</text>
+  <text x="488" y="468" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="22">frontmatter shape</text>
+
+  <rect x="812" y="208" width="296" height="330" rx="20" fill="#fff" stroke="#111" stroke-width="4"/>
+  <text x="836" y="248" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="32">3. Generate</text>
+  <text x="836" y="290" fill="#111" font-family="'Courier New', monospace" font-size="22">python3 scripts/</text>
+  <text x="836" y="318" fill="#111" font-family="'Courier New', monospace" font-size="22">generate_openai_yaml.py</text>
+  <text x="836" y="372" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="24">Writes:</text>
+  <text x="848" y="408" fill="#111" font-family="'Courier New', monospace" font-size="20">agents/</text>
+  <text x="848" y="438" fill="#111" font-family="'Courier New', monospace" font-size="20">openai.yaml</text>
+  <text x="848" y="478" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="22">Optional UI fields</text>
+
+  <path d="M392 374h40" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M422 358l22 16-22 16" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M752 374h40" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+  <path d="M782 358l22 16-22 16" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="92" y="592" fill="#111" font-family="'Comic Sans MS', 'Chalkboard SE', cursive" font-size="24">Truthful sketch: this repo is a prompt-and-script workflow, not a full app UI.</text>
+</svg>
